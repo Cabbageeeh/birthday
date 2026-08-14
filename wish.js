@@ -194,13 +194,17 @@ function sealTheWish(cardDiv, textarea, contentDiv, onNext) {
             color: var(--color-text);
             border: var(--border-default) solid var(--color-secondary);
             border-radius: var(--radius-lg);
-            padding: var(--space-2xl);
+            padding: var(--space-lg);
             text-align: center;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            max-width: 100%;
+            box-sizing: border-box;
         `;
         sealedMessageDiv.innerHTML = `
             <div class="sealed-icon" style="font-size: 3rem; margin-bottom: var(--space-md);">🎀</div>
-            <p class="sealed-text" style="font-family: var(--font-heading); font-size: var(--text-lg); color: var(--color-primary); margin-bottom: var(--space-sm);">Harapanmu sudah tersimpan aman,</p>
-            <p class="sealed-text-small" style="font-family: var(--font-body); font-size: var(--text-base); color: var(--color-text);">cuma buat kamu 💛</p>
+            <p class="sealed-text" style="font-family: var(--font-heading); font-size: var(--text-lg); color: var(--color-primary); margin-bottom: var(--space-sm); word-wrap: break-word; overflow-wrap: break-word;">Harapanmu sudah tersimpan aman,</p>
+            <p class="sealed-text-small" style="font-family: var(--font-body); font-size: var(--text-base); color: var(--color-text); word-wrap: break-word; overflow-wrap: break-word;">cuma buat kamu 💛</p>
         `;
         
         // Insert message ke dalam card (ganti textarea)

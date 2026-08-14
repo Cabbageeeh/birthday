@@ -5361,6 +5361,9 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: var(--shadow-lg);
   max-width: 80%;
   margin: 0 auto;
+  box-sizing: border-box;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .sealed-icon {
@@ -5376,6 +5379,8 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: var(--space-sm);
   font-weight: var(--weight-semibold);
   line-height: var(--leading-normal);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .sealed-text-small {
@@ -5383,6 +5388,8 @@ h1, h2, h3, h4, h5, h6 {
   font-size: var(--text-lg);
   color: var(--color-gold-dark);
   font-weight: var(--weight-medium);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 /* Buttons */
@@ -5505,6 +5512,11 @@ h1, h2, h3, h4, h5, h6 {
     min-width: 160px;
     font-size: var(--text-base);
     padding: var(--space-sm) var(--space-lg);
+  }
+  
+  .wish-sealed-message {
+    padding: var(--space-md);
+    max-width: 90%;
   }
   
   .wish-ribbon {
