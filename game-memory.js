@@ -140,7 +140,7 @@ function renderGameMemory(container, callbacks) {
             if (matchedCount === totalPairs) {
               setTimeout(() => showWinOverlay(), 500);
             }
-          }, 400);
+          }, 300);
         } else {
           // TIDAK MATCH - tutup lagi
           setTimeout(() => {
@@ -157,7 +157,7 @@ function renderGameMemory(container, callbacks) {
 
             flippedCards = [];
             isLocked = false;
-          }, 800);
+          }, 600);
         }
       }
     };
